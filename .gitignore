@@ -1,0 +1,20 @@
+# Node modules
+node_modules/
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Hardhat build output
+blockchain/artifacts/
+blockchain/cache/
+blockchain/ignition/deployments/
+blockchain/typechain-types/
+
+# Environment variables
+.env
+.env.local
+
+# OS generated files
+.DS_Store
